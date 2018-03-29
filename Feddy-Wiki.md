@@ -26,7 +26,11 @@ Feddy这个单词中五个字母代表front end, Discover & develop & you
 
 Feddy是一个由前端爱好者自发形成的开源非营利组织，我们前端领域的趋势和技术，崇尚自由和分享。
 
-Feddy通过定期线下分享会等方式来促进成员间的交流，我们在推进一些前端开源项目，具体请关注Feddy官方github账号
+Feddy通过定期线下分享会等方式来促进成员间的交流，我们在推进一些前端开源项目，具体请关注：
+
+Feddy官方github账号：[Feddy Team](https://github.com/FeddyTeam)
+
+Feddy官方网站：[Feddy Team](https://feddy.org/)
 
 ## logo
 ![Feddy logo](https://feddy.org/dist/22b318bdbbf02a3068c60205a3362143.png)
