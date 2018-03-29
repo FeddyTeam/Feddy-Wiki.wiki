@@ -16,7 +16,9 @@
 
 
 [Feddy微信群](#user-content-feddy微信群)
-
+* [Vue&React技术交流群](#user-content-vuereact技术交流群)
+* [Feddy开源项目群](#user-content-feddy开源项目群)
+* [Feddy程序与工作群](#user-content-feddy程序与工作群)
 
 ## Feddy介绍
 这里是介绍
@@ -28,9 +30,10 @@ Feddy是一个由前端爱好者自发形成的开源非营利组织，我们前
 
 Feddy通过定期线下分享会等方式来促进成员间的交流，我们在推进一些前端开源项目，具体请关注：
 
+Feddy官方网站：[Feddy Team](https://feddy.org/)
+
 Feddy官方github账号：[Feddy Team](https://github.com/FeddyTeam)
 
-Feddy官方网站：[Feddy Team](https://feddy.org/)
 
 ## logo
 ![Feddy logo](https://feddy.org/dist/22b318bdbbf02a3068c60205a3362143.png)
@@ -69,6 +72,6 @@ Feddy有多个微信群，你可以不受限制的加入任何你感兴趣的群
 * 群主：陶如意
 * 简介：巴拉巴拉
 
-### Feddy需求消化群
+### Feddy程序与工作群
 * 群主：陶如意
 * 简介：巴拉巴拉
