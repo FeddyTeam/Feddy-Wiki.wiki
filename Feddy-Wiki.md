@@ -21,7 +21,6 @@
 * [Feddy程序与工作群](#user-content-feddy程序与工作群)
 
 ## Feddy介绍
-这里是介绍
 
 ### 名称和简介
 Feddy这个单词中五个字母代表front end, Discover & develop & you
@@ -68,6 +67,21 @@ Feddy的前身是一个由几个前端爱好者组成的松散的小团体。
 Feddy分享会的形式是演讲与讨论，主题不设限，但需要与前端相关，通常而言，我们的主题会聚焦在关于前端领域自己的思考/技术上有取得突破/大牛的分享聊天等主题上。
 
 除内部人员分享之外，我们会邀请业界大牛与我们聊天、分享经验，杭州的大牛很多，上次我们就很荣幸的邀请到了芋头前辈来和我们聊了聊。大牛分享的部分，主要是就趋势与职场工作和我们分享经验
+
+
+## 开源项目
+
+### Feddy 博客
+
+基于ghost开发，承载了小伙伴们的思想
+
+[Feddy 博客](https://github.com/FeddyTeam/FeddyBlog-Home)
+
+### 同步FUN
+
+免登录的文字信息同步平台
+
+[同步FUN](https://github.com/FeddyTeam/tongbu.fun)
 
 
 ## Feddy微信群
