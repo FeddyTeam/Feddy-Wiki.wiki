@@ -20,6 +20,8 @@
 * [Feddy开源项目群](#user-content-feddy开源项目群)
 * [Feddy程序与工作群](#user-content-feddy程序与工作群)
 
+[加入Feddy](#user-content-加入feddy)
+
 ## Feddy介绍
 
 ### 名称和简介
@@ -110,3 +112,12 @@ Feddy有多个微信群，你可以不受限制的加入任何你感兴趣的群
 温馨提示：为了吸引更多人的注意，发布需求之前发个红包才是正道。
 
 外部人员申请加入请先联系群主。
+
+
+***
+
+## 加入Feddy
+
+Feddy欢迎所有爱好前端技术的小伙伴，如果你想加入Feddy，请
+
+[点击这里](https://feddy.org/)
