@@ -89,6 +89,13 @@ Feddy分享会的形式是演讲与讨论，主题不设限，但需要与前端
 
 [同步FUN](https://github.com/FeddyTeam/tongbu.fun)
 
+### Hexo博客主题
+
+[Hexo博客主题](https://github.com/SuperKieran/TKL)
+
+### Hexo 站内搜索
+
+[Hexo 站内搜索](https://github.com/SuperKieran/hexo-generator-search-zip)
 
 ***
 
