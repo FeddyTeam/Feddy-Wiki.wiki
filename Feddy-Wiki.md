@@ -37,7 +37,7 @@ Feddy官方github账号：[Feddy Team](https://github.com/FeddyTeam)
 
 
 ## logo
-![Feddy logo](https://feddy.org/dist/22b318bdbbf02a3068c60205a3362143.png)
+![Feddy logo](https://raw.githubusercontent.com/FeddyTeam/Feddy-Wiki/master/logo.png)
 
 logo的意义
 
@@ -96,6 +96,14 @@ Feddy分享会的形式是演讲与讨论，主题不设限，但需要与前端
 ### Hexo 站内搜索
 
 [Hexo 站内搜索](https://github.com/SuperKieran/hexo-generator-search-zip)
+
+### 七牛图床管理
+
+[七牛图床管理](https://github.com/JakeLaoyu/qiniu-images-manager)
+
+### Nodejs中文基础教程
+
+[Nodejs中文基础教程](https://github.com/JakeLaoyu/Nodejs-tutorial)
 
 ***
 
